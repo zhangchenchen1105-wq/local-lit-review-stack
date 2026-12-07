@@ -1,0 +1,11 @@
+*.db
+*.db-wal
+*.db-shm
+*.gguf
+*.pdf
+data/
+logs/
+tmp/
+__pycache__/
+.venv/
+.env

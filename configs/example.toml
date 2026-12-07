@@ -1,0 +1,33 @@
+# 示例配置：所有路径与模型名均为占位符
+[paths]
+data_dir = "D:/lit-data"
+db = "D:/lit-data/lit.db"
+runtime_dir = "D:/lit-runtime"
+models_dir = "D:/models"
+bin_dir = "D:/llama.cpp"
+
+[llm]
+port = 8080
+model_file = "Ternary-Bonsai-2-4B-Q2_0.gguf"
+ctx_size = 131072
+kv_type = "iq4_nl"
+parallel = 1
+auto_start_model = true
+
+[analysis]
+domain = "music"
+analysis_workers = 1
+max_prompt_tokens = 10000
+
+[pdf]
+timeout_s = 25
+retries = 1
+min_bytes = 10000
+max_mb = 100
+workers = 16
+delay_s = 0.3
+
+[api]
+# 不要提交真实 key；用环境变量或本地未跟踪文件
+openalex_key = ""
+semantic_scholar_key = ""
